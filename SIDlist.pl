@@ -1,6 +1,3 @@
-# TODO: SID infos should be spewed out in an organized fashion
-# (alphabetically)
-#
 # Version 5 reports include the raw flags and configuration, generated SID
 # addresses, panning settings, FM OPL requirement, and embedded song lengths.
 # External song lengths take precedence in SONGLEN; embedded lengths are also
